@@ -1,0 +1,35 @@
+================================================================================
+WHEAT CLASSIFICATION LIBRARY - SUMMARY REPORT
+================================================================================
+Generated: 2025-09-03 12:54:44
+
+TRAINING DATA SUMMARY:
+----------------------------------------
+Total samples: 2192
+Feature bands: 35
+Classes: 5
+
+Class distribution:
+  Potato      :  938 ( 42.8%)
+  Other       :  751 ( 34.3%)
+  Wheat       :  503 ( 22.9%)
+
+MODEL INFORMATION:
+----------------------------------------
+Algorithm: Random Forest
+Trees: 1000
+Features: 35
+
+COLOR PALETTE (High Contrast):
+----------------------------------------
+  Wheat: #ff3333 (Red)
+  Potato: #6bff33 (Green)
+  Sugarcane: #333cff (Blue)
+  Plantation: #33ffda (Cyan)
+  Other: #ff33eb (Magenta)
+
+FILES GENERATED:
+----------------------------------------
+  - Training data: training_samples_robust_multitemporal_35bands.csv
+  - Model file: wheat_random_forest_model.joblib
+  - Summary: wheat_classification_summary.txt
